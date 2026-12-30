@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050505">
+<title>GAIT</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<main>
+<header>
+<h1>GAIT</h1>
+<div class="transport">
+  <button id="play" class="inverse" aria-label="Play"></button>
+  <button id="stop" aria-label="Stop" data-icon="stop" title="Стоп"></button>
+
+</div>
+<div class="tools">
+  <button id="mute" data-icon="speaker" aria-label="Mute" title="Выключить звук"></button>
+  <input id="volume" aria-label="Volume" type="range" min="0" max="100" value="74">
+  <button id="help" title="Как играть" aria-label="Help">?</button>
+</div>
+</header>
+<section class="deck">
+  <aside class="gaits">
+    <h2><small>01</small> Gait</h2>
+    <nav aria-label="Gaits"></nav>
+    <button id="auto" aria-pressed="false" title="Смена аллюра каждые четыре такта">Free run <span></span></button>
+    <div class="tunes">
+      <div class="tune-head">Melody<button id="solo" title="Отключить мелодию и оставить бит" aria-pressed="false" data-icon="speaker"></button></div>
+      <div>
+        <button id="prev" title="Предыдущая мелодия" data-icon="prev"></button>
+        <output id="tune" aria-live="polite"></output>
+        <button id="next" title="Следующая мелодия" data-icon="next"></button>
+      </div>
+    </div>
+  </aside>
+  <div class="stage">
+    <canvas id="horse" aria-label="Horse in motion. Click a hoof to edit its sound."></canvas>
+    <div class="view"><i></i><span id="status">STANDBY</span></div>
+    <output id="gesture" hidden></output>
+    <div id="xy">X 000 &nbsp; Y 000</div>
+    <canvas id="scope" width="440" height="90"></canvas>
+    <div id="bpm"><strong>124</strong> BPM</div>
+  </div>
+  <aside class="motion">
+    <h2><small>02</small> Motion<button id="restore" title="Сброс параметров" data-icon="reset"></button></h2>
+    <div id="ranges"></div>
+  </aside>
+</section>
+<section class="surfaces">
+  <h2><small>03</small> Surface</h2>
+  <div id="materials"></div>
+</section>
+<section class="sequence">
+  <div class="strip">
+    <h2><small>04</small> Sequencer</h2>
+    <div id="beats" role="group" aria-label="Beat"></div>
+    <div class="edit">
+      <button id="dice" data-icon="dice" title="Случайный бит"></button>
+      <button id="undo" data-icon="undo" title="Отменить правку"></button>
+      <button id="clear" data-icon="clear" title="Очистить сетку"></button>
+    </div>
+  </div>
+  <div id="grid"></div>
+</section>
+</main>
+<dialog id="dialog">
+  <button id="closeDialog" type="button" data-icon="close" aria-label="Закрыть"></button>
+  <div id="content"></div>
+</dialog>
+<script src="./vendor/Tone.js"></script>
+<script src="./assets/voices.js"></script>
+<script src="./js/scores.js"></script>
+<script src="./js/audio.js"></script>
+<script src="./js/main.js"></script>
+<script src="./js/sequencer.js"></script>
+<script src="./js/gaits.js"></script>
+<script src="./js/halftone.js"></script>
+<script src="./js/horse.js"></script>
+</body></html>

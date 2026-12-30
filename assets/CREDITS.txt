@@ -1,0 +1,13 @@
+Individual notes of flute, solo violin and harp from Versilian Studios
+Chamber Orchestra 2 Community Edition (VSCO 2 CE).
+https://github.com/sgossner/VSCO-2-CE
+Recorded by Sam Gossner and Simon Dalzell. Sample editing by Elan Hickler / Soundemote.
+CC0 1.0 Universal. See CC0.txt.
+Source patches: Woodwinds/Flute/susNV, Strings/Solo Violin/Arco Vib, Strings/Harp.
+Trimmed, tuned, level-matched and resampled to mono 24 kHz for local playback.
+These recordings are individual notes. All three tunes are original to this project.
+
+IBM Plex Mono Regular, IBM. SIL Open Font License 1.1. See OFL.txt.
+https://github.com/google/fonts/tree/main/ofl/ibmplexmono
+
+Tone.js 14.8.49, MIT. See vendor/LICENSE.md.
